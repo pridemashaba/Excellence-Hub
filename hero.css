@@ -1,0 +1,27 @@
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(26, 79, 139, 0.8), rgba(26, 79, 139, 0.9)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 160px 0 100px;
+    margin-top: 70px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
